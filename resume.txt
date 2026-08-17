@@ -1,0 +1,89 @@
+Yes. Here's the resume recreated in editable text format.
+Kriti Jaiswal
++91 1234567899
+India
+XXXX@yahoo.com
+linkedin.com/in/kriti-jaiswal1
+github.com/...
+EDUCATION
+Lovely Professional University
+Bachelor of Technology – Computer Science and Engineering
+CGPA: 8.60
+Punjab, India
+Aug. 2020 – June 2024
+EXPERIENCE
+Software Development Engineer Intern
+GE Digital
+Hyderabad, India
+Jan 2024 – July 2024
+• Developed and deployed RESTful APIs using Java (Spring Boot) and ORM tools
+(Hibernate/JPA) to enable efficient data access and robust CRUD operations across
+relational databases.
+• Enhanced search and data retrieval performance by optimizing queries and integrating
+custom filtering mechanisms within a high-traffic operational insights platform.
+• Maintained high code quality through peer code reviews, adherence to clean code
+principles, and implementation of comprehensive unit and integration tests using JUnit
+and Mockito.
+Amazon ML Summer School
+Amazon (Virtual)
+July 2022 – August 2022
+• Implemented supervised, unsupervised, and complex Machine Learning algorithms
+using Python libraries including Scikit-learn, NumPy, and Pandas.
+• Developed machine learning models for diverse projects using advanced algorithms
+and tools, achieving accuracy rates exceeding 95%.
+PROJECTS
+Women Security App
+Java | XML | Firebase | Android Studio
+July 2022 – Dec 2022
+• Developed an Android mobile application enabling real-time location tracking among
+users in private groups via unique join codes.
+• Integrated emergency features such as one-click SOS alerts, calls, and messaging to
+pre-defined contacts.
+• Utilized Firebase for real-time database, authentication, and secure data
+synchronization.
+CGPA Booster
+HTML | CSS | JavaScript
+Jan 2022 – June 2022
+• Engineered an innovative Ed-Tech platform that empowers students to learn, teach,
+and collaborate seamlessly.
+• Developed CGPA Booster as a transformative solution designed to bridge the critical
+gap between students and vital study resources.
+• Built the platform from the ground up using HTML, CSS, and JavaScript, ensuring a
+user-friendly, interactive, and scalable interface.
+CERTIFICATES / ACHIEVEMENTS
+• CGPA Booster: Attracted 10,000+ monthly visitors, Google AdSense approved.
+• Hacktoberfest 2021/2022: Contributed to open source by submitting 8+ pull requests
+accepted on GitHub.
+• Top 50 in Codeathon: Ranked among the top 50 students in GE Digital's global
+competition.
+• 1,000+ DSA Questions Solved: Completed challenges on LeetCode, CodeChef, and
+GeeksforGeeks (GFG).
+TECHNICAL SKILLS
+Programming Languages
+• C++
+• C
+• Java
+• JavaScript
+• Python
+Databases
+• MySQL
+• PostgreSQL
+Frameworks
+• Spring Boot
+• MVC
+• Bootstrap
+Tools & Technologies
+• AWS
+• Git
+• JUnit
+• Jenkins
+• RESTful Web Services
+Core Concepts
+• Data Structures & Algorithms (DSA)
+• Object-Oriented Programming (OOP)
+• Microservices
+• Operating Systems
+• Computer Networks
+This version is fully editable and can be copied into Microsoft Word, Google Docs, LaTeX
+(Overleaf), or any resume builder. It closely matches the content shown in the image while
+preserving the original section structure.

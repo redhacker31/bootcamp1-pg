@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyberpunk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PORTFOLIO_TITLE}}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+{{EMBEDDED_STYLES}}
+    </style>
+</head>
+<body>
+    <!-- Top Action & Navigation Bar -->
+    <div class="quick-nav-container">
+        <nav class="quick-nav">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+        </nav>
+
+        <div class="action-bar-right">
+            <select id="themeSelector" class="theme-select" onchange="changeTheme(this.value)" title="Choose Color Theme">
+                <option value="cyberpunk">🎨 Theme: Cyberpunk Neon</option>
+                <option value="aurora">🌌 Theme: Aurora Emerald</option>
+                <option value="sunset">⚡ Theme: Sunset Ember</option>
+                <option value="sapphire">💎 Theme: Sapphire Luxe</option>
+                <option value="light">☀️ Theme: Modern Light</option>
+            </select>
+            <button onclick="window.print()" class="action-pill-btn" title="Print or Save as PDF">
+                <span>🖨️ Save PDF</span>
+            </button>
+            <a href="/" class="action-pill-btn" style="background: var(--gradient-accent); color: #ffffff;" title="Back to Resume Studio">
+                <span>⚡ Edit</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="portfolio-container">
+        <!-- Hero Header -->
+        <header id="about" class="hero-card">
+            <div class="profile-wrapper">
+                <div class="profile-header-top">
+                    <div class="profile-avatar-circle">{{INITIALS}}</div>
+                    <div>
+                        <h1 class="profile-name">{{NAME}}</h1>
+                        {{HEADLINE_HTML}}
+                    </div>
+                </div>
+                {{SUMMARY_HTML}}
+                {{CONTACT_HTML}}
+            </div>
+        </header>
+
+        <!-- Dynamic Sections -->
+        {{SKILLS_SECTION}}
+        {{EXPERIENCE_SECTION}}
+        {{EDUCATION_SECTION}}
+        {{PROJECTS_SECTION}}
+        {{ACHIEVEMENTS_SECTION}}
+
+        <!-- Footer -->
+        <footer class="portfolio-footer">
+            <p>Crafted with <span>AI Resume Portfolio Studio</span> • Built for Professional Impact</p>
+        </footer>
+    </div>
+
+    <script>
+        function changeTheme(themeName) {
+            document.documentElement.setAttribute('data-theme', themeName);
+            try {
+                localStorage.setItem('portfolio_user_theme', themeName);
+            } catch(e) {}
+        }
+
+        // Restore saved theme if any
+        (function() {
+            try {
+                const saved = localStorage.getItem('portfolio_user_theme');
+                if (saved) {
+                    document.documentElement.setAttribute('data-theme', saved);
+                    const sel = document.getElementById('themeSelector');
+                    if (sel) sel.value = saved;
+                }
+            } catch(e) {}
+        })();
+    </script>
+</body>
+</html>

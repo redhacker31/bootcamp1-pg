@@ -1,0 +1,21 @@
+# Environment variables (contains private API keys)
+.env
+
+# Node.js
+node_modules/
+dist/
+
+# Python runtime artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# System / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
